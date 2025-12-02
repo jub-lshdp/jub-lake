@@ -15,3 +15,5 @@ You can launch the full instance using Docker Compose.
 ```bash
 git clone https://github.com/Muyal-Jub/jub-lake
 cd jub-lake
+chmod +x deploy.sh && ./deploy.sh
+```
